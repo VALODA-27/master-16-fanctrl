@@ -1,0 +1,25 @@
+/* Палитра та же, что в окне программы; тему и акцент подставляет программа */
+:root{--back:#f3f3f3;--card:#fff;--line:#e2e2e2;--text:#1b1b1b;--dim:#707070;--red:#c42b1c}
+.dark{--back:#202020;--card:#2b2b2b;--line:#3e3e3e;--text:#f2f2f2;--dim:#9b9b9b;--red:#ff6361}
+*{box-sizing:border-box}
+html{background:var(--back);scroll-behavior:smooth}
+body{margin:0 auto;max-width:800px;padding:24px 16px 48px;background:var(--back);color:var(--text);font:15px/1.55 "Segoe UI",system-ui,sans-serif}
+h1{font:600 26px "Segoe UI Semibold","Segoe UI",sans-serif;margin:0 0 4px}
+h2{font:600 17px "Segoe UI Semibold","Segoe UI",sans-serif;margin:0 0 10px}
+p{margin:6px 0}ul{margin:6px 0;padding-left:20px}li{margin:3px 0}
+.sub,small{color:var(--dim)}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+nav a{color:var(--text);text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:4px 12px}
+nav a:hover{border-color:var(--accent)}
+section{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 18px;margin:12px 0}
+.shot{position:relative;margin:8px 0 14px;container-type:inline-size}
+.shot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
+.pin,.n{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#f59e0b;color:#111;font-weight:700;font-style:normal}
+.pin{position:absolute;width:22px;height:22px;margin:-11px 0 0 -11px;font-size:12px;box-shadow:0 0 0 2px var(--card)}
+@container (max-width:520px){.pin{width:16px;height:16px;margin:-8px 0 0 -8px;font-size:9px}}
+.n{width:20px;height:20px;font-size:12px}
+table{width:100%;border-collapse:collapse}
+td{border-top:1px solid var(--line);padding:6px 8px;vertical-align:top}
+td:first-child{width:30px;padding-left:0}
+kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 6px;font:13px "Segoe UI",sans-serif;background:var(--back)}
+.warn{border-left:3px solid var(--red);padding-left:10px}

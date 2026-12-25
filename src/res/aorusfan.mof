@@ -1,0 +1,29 @@
+// Описание тех же ACPI-WMI методов (те же guid и номера), что даёт Gigabyte.
+// Регистрируется только если классов GB_WMIACPI_* в системе нет.
+#pragma namespace("\\\\.\\root\\wmi")
+
+[WMI, Dynamic, Provider("WmiProv"), Locale("MS\\0x409"), guid("{ABBC0F6F-8EA1-11d1-00A0-C90629100000}")]
+class AorusFan_Get
+{
+    [key, read] string InstanceName;
+    [read] boolean Active;
+    [WmiMethodId(70), Implemented] void GetCPUFanDuty([out] uint8 Data);
+    [WmiMethodId(71), Implemented] void GetGPUFanDuty([out] uint8 Data);
+    [WmiMethodId(103), Implemented] void GetStepFanStatus([out] uint16 Data);
+    [WmiMethodId(106), Implemented] void GetFixedFanStatus([out] uint16 Data);
+    [WmiMethodId(113), Implemented] void GetAutoFanStatus([out] uint8 Data);
+    [WmiMethodId(225), Implemented] void getCpuTemp([out] uint16 Data);
+    [WmiMethodId(228), Implemented] void getRpm1([out] uint16 Data);
+    [WmiMethodId(229), Implemented] void getRpm2([out] uint16 Data);
+};
+
+[WMI, Dynamic, Provider("WmiProv"), Locale("MS\\0x409"), guid("{ABBC0F75-8EA1-11d1-00A0-C90629100000}")]
+class AorusFan_Set
+{
+    [key, read] string InstanceName;
+    [read] boolean Active;
+    [WmiMethodId(103), Implemented] void SetStepFanStatus([in] uint8 Data, [out] uint8 DataOut);
+    [WmiMethodId(106), Implemented] void SetFixedFanStatus([in] uint8 Data, [out] uint8 DataOut);
+    [WmiMethodId(107), Implemented] void SetFixedFanSpeed([in] uint8 Data, [out] uint8 DataOut);
+    [WmiMethodId(113), Implemented] void SetAutoFanStatus([in] uint8 Data, [out] uint8 DataOut);
+};

@@ -1,0 +1,27 @@
+// Значок, манифест и профили по умолчанию внутри exe
+#include <windows.h>
+1 ICON "src/res/app.ico"
+2 RCDATA "profiles.json"
+3 RCDATA "src/res/aorusfan.mof"
+4 RCDATA "src/res/help_ru.html"
+5 RCDATA "src/res/help_en.html"
+6 RCDATA "src/res/help.css"
+1 RT_MANIFEST "src/res/app.manifest"
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION 5,5,0,0
+PRODUCTVERSION 5,5,0,0
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "FileDescription", "Master 16 fanctrl"
+      VALUE "ProductName", "Master 16 fanctrl"
+      VALUE "FileVersion", "5.5"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0409, 1200
+  END
+END

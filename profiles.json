@@ -1,0 +1,37 @@
+{
+  "activeProfile": null,
+  "safety": {
+    "minDutyPercent": 25,
+    "cpuEmergencyC": 90,
+    "gpuEmergencyC": 85,
+    "rampUpPercentPerSec": 10,
+    "rampDownPercentPerSec": 5
+  },
+  "profiles": [
+    {
+      "name": "Тихий",
+      "preset": "quiet",
+      "hysteresisC": 2,
+      "cpuCurve": [
+        { "tempC": 45, "dutyPercent": 25 },
+        { "tempC": 60, "dutyPercent": 30 },
+        { "tempC": 70, "dutyPercent": 40 },
+        { "tempC": 78, "dutyPercent": 55 },
+        { "tempC": 84, "dutyPercent": 75 },
+        { "tempC": 89, "dutyPercent": 100 }
+      ]
+    },
+    {
+      "name": "Игровой",
+      "preset": "gaming",
+      "hysteresisC": 2,
+      "cpuCurve": [
+        { "tempC": 45, "dutyPercent": 35 },
+        { "tempC": 60, "dutyPercent": 50 },
+        { "tempC": 70, "dutyPercent": 65 },
+        { "tempC": 80, "dutyPercent": 85 },
+        { "tempC": 85, "dutyPercent": 100 }
+      ]
+    }
+  ]
+}
