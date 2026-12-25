@@ -6,11 +6,7 @@
 
 Значения температуры и оборотов на снимках демонстрационные.
 
-![Профиль «Игровой»](screenshots/profile-ru.png)
-
 ![Gaming profile, English interface](screenshots/profile-en.png)
-
-![Режим «Стоковый»](screenshots/stock-ru.png)
 
 ## Предупреждение о рисках
 
